@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080d18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+h2 {
+  margin-top: 35px;
+}
+
+input {
+  background: #202c40;
+  color: white;
+  border: 1px solid #34445e;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+input::placeholder {
+  color: #9ba9bd;
+}
+
+button:hover {
+  opacity: 0.85;
+}
